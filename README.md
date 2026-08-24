@@ -28,4 +28,5 @@ There is a lot happening around commoditizing automation for mobile devices thro
 ## Automation DSLs and tools
 
 - [swift-sh](https://github.com/mxcl/swift-sh): Easily script with third-party Swift dependencies.
-- [Sake](https://github.com/kattouf/Sake): 🍶 Swift-based utility for managing project commands, inspired by Make. 
+- [Sake](https://github.com/kattouf/Sake): 🍶 Swift-based utility for managing project commands, inspired by Make.
+- [optics-framework](https://github.com/mozarkai/optics-framework): Keyword-driven test automation DSL for mobile, web and Smart TV apps — tests are plain CSV/YAML data executed over Appium, Selenium and Playwright, with self-healing locators that fall back across XPath, text, OCR and image strategies.
